@@ -1,0 +1,2 @@
+Registrar un reporte de un problema en la  comunidad.
+Recibir una notificación en Telegram cuando se registre un nuevo reporte.

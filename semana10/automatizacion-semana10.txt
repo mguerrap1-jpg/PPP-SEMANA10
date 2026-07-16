@@ -1,0 +1,7 @@
+Evento: Se registra un nuevo reporte en el sistema.
+
+Acción: n8n detecta el nuevo reporte y envía una notificación a un grupo de Telegram.
+
+Mensaje: "Nuevo reporte recibido. Ingresa al sistema para revisarlo y darle seguimiento."
+
+Información que no debe enviarse: nombres completos, documentos de identidad, direcciones, números de teléfono, contraseñas, correos electrónicos ni cualquier otro dato personal o sensible.
